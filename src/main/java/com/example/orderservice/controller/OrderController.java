@@ -39,6 +39,4 @@ public class OrderController {
         OrderResponse response = orderService.updateStatus(id, status);
         return ResponseEntity.ok(response);
     }
-
-
 }
